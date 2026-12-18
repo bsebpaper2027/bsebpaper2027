@@ -1,0 +1,642 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BSEB 12th Question Paper 2027</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --navy:#061b48;
+ --blue:#0756d9;
+ --yellow:#ffcf24;
+ --light:#edf4ff;
+}
+body{
+ font-family:Arial,sans-serif;
+ background:#edf4ff;
+ color:#071d4b;
+ overflow-x:hidden;
+}
+
+/* HEADER */
+.header{
+ background:#061b48;
+ color:white;
+ min-height:88px;
+ padding:12px 2%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ border-bottom:3px solid #ffcc22;
+}
+.brand{
+ display:flex;
+ align-items:center;
+ gap:12px;
+ min-width:0;
+}
+.brand-icon{
+ width:52px;height:52px;
+ border:2px solid #ffcf24;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ color:#ffcf24;
+ font-weight:900;
+ font-size:24px;
+ flex-shrink:0;
+}
+.brand-text h1{font-size:21px}
+.brand-text h2{
+ color:#ffcf24;
+ font-size:15px;
+ margin:3px 0;
+}
+.brand-text p{font-size:11px;color:#c9d7f2}
+.nav{
+ display:flex;
+ align-items:center;
+ gap:clamp(8px,2vw,27px);
+}
+.nav a{
+ color:white;
+ text-decoration:none;
+ font-weight:bold;
+ font-size:13px;
+ white-space:nowrap;
+}
+.nav a:hover{color:#ffcf24}
+.admin{
+ border:2px solid #ffcf24;
+ border-radius:30px;
+ padding:10px 14px;
+}
+
+/* HERO */
+.hero{
+ background:
+ radial-gradient(circle at 75% 30%,#286acb 0,transparent 40%),
+ linear-gradient(110deg,#061b48,#073d9c);
+ color:white;
+ padding:35px 3% 32px;
+ position:relative;
+}
+.hero-inner{
+ max-width:1500px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:1.25fr .75fr;
+ align-items:center;
+ gap:25px;
+}
+.hero-content{padding:15px 2%}
+.badge{
+ display:inline-block;
+ background:#ffcf24;
+ color:#071d4b;
+ padding:10px 17px;
+ border-radius:30px;
+ font-size:13px;
+ font-weight:bold;
+ margin-bottom:20px;
+}
+.hero h2{
+ font-size:clamp(29px,4vw,55px);
+ line-height:1.08;
+ margin-bottom:15px;
+}
+.hero h2 span{color:#ffcf24}
+.hero h3{
+ font-size:clamp(17px,2vw,25px);
+ margin-bottom:12px;
+}
+.hero-content p{
+ color:#e1eaff;
+ line-height:1.65;
+ font-size:15px;
+ max-width:650px;
+}
+.checks{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:14px;
+ margin-top:25px;
+}
+.check{
+ display:flex;
+ align-items:center;
+ gap:9px;
+ font-size:14px;
+ font-weight:bold;
+}
+.check b{
+ background:#ffcf24;
+ color:#061b48;
+ width:25px;height:25px;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+}
+
+/* STUDENT VISUAL */
+.visual{
+ min-height:310px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ position:relative;
+}
+.study-art{
+ width:100%;
+ max-width:440px;
+ min-height:280px;
+ border-radius:22px;
+ background:linear-gradient(145deg,#dcecff,#86b8f8);
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ overflow:hidden;
+ position:relative;
+ box-shadow:0 15px 40px #00113c55;
+}
+.study-art:before{
+ content:"";
+ position:absolute;
+ width:230px;height:230px;
+ border-radius:50%;
+ background:#ffffff70;
+ top:-75px;right:-50px;
+}
+.student{
+ font-size:100px;
+ z-index:1;
+}
+.study-art h3{
+ z-index:1;
+ color:#092b68;
+ font-size:22px;
+}
+.study-art p{
+ z-index:1;
+ color:#123e81;
+ margin-top:8px;
+ font-size:13px;
+}
+
+/* LOGIN */
+.login-card{
+ background:white;
+ color:#071d4b;
+ border-radius:17px;
+ padding:22px;
+ width:100%;
+ max-width:440px;
+ margin:auto;
+ box-shadow:0 15px 45px #00143b55;
+}
+.login-title{
+ background:#061b48;
+ color:white;
+ text-align:center;
+ border-radius:30px;
+ padding:13px;
+ font-size:19px;
+ margin-top:-42px;
+ margin-bottom:23px;
+ border:2px solid #b9d2ff;
+}
+.tabs{
+ display:flex;
+ gap:10px;
+ margin-bottom:20px;
+}
+.tabs button{
+ width:50%;
+ padding:12px 5px;
+ border:1px solid #cbdafa;
+ background:#f0f5ff;
+ border-radius:10px;
+ color:#082452;
+ font-weight:bold;
+ cursor:pointer;
+ font-size:13px;
+}
+.tabs button.active{
+ background:#0756d9;
+ color:white;
+}
+.field{margin-bottom:15px}
+.field label{
+ display:block;
+ font-size:13px;
+ font-weight:bold;
+ margin-bottom:8px;
+}
+.field input{
+ width:100%;
+ padding:13px;
+ border:1px solid #cbdafa;
+ border-radius:9px;
+ outline:none;
+ font-size:14px;
+ background:#fbfdff;
+}
+.field input:focus{border-color:#0756d9}
+.submit{
+ width:100%;
+ padding:14px;
+ background:linear-gradient(90deg,#0878ed,#064bc4);
+ color:white;
+ border:0;
+ border-radius:9px;
+ font-weight:bold;
+ font-size:16px;
+ cursor:pointer;
+}
+.form{display:none}
+.form.active{display:block}
+.message{
+ margin-top:12px;
+ font-size:12px;
+ line-height:1.5;
+ color:#b42318;
+ text-align:center;
+}
+.or{
+ display:flex;
+ align-items:center;
+ gap:12px;
+ margin:16px 0;
+ color:#6c7b98;
+ font-size:12px;
+}
+.or:before,.or:after{
+ content:"";
+ height:1px;
+ background:#d1dced;
+ flex:1;
+}
+.new-user{
+ text-align:center;
+ font-size:13px;
+}
+.new-user button{
+ background:none;
+ border:0;
+ color:#0756d9;
+ text-decoration:underline;
+ font-weight:bold;
+ cursor:pointer;
+}
+.security{
+ text-align:center;
+ font-size:12px;
+ margin-top:15px;
+ color:#60718d;
+}
+
+/* FEATURES */
+.features{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:14px;
+ padding:22px 2%;
+ max-width:1500px;
+ margin:auto;
+}
+.feature{
+ display:flex;
+ align-items:center;
+ gap:12px;
+ background:white;
+ border:1px solid #d9e6ff;
+ border-radius:14px;
+ padding:17px 12px;
+ box-shadow:0 5px 15px #133d8210;
+ min-width:0;
+}
+.feature-icon{
+ width:47px;height:47px;
+ flex-shrink:0;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ font-size:24px;
+ background:#e5efff;
+}
+.feature h3{font-size:14px;margin-bottom:5px}
+.feature p{font-size:11px;color:#50617f}
+
+/* ABOUT */
+.about{
+ display:grid;
+ grid-template-columns:1fr 1.8fr 1fr;
+ align-items:center;
+ gap:18px;
+ padding:5px 2% 22px;
+ max-width:1500px;
+ margin:auto;
+}
+.about-img{
+ background:linear-gradient(120deg,#c5e0ff,#edf5ff);
+ border-radius:13px;
+ padding:25px 10px;
+ text-align:center;
+ font-size:45px;
+}
+.about h2{font-size:24px;margin-bottom:8px}
+.about p{font-size:13px;line-height:1.6;color:#344a70}
+.quote{
+ background:#061b48;
+ color:white;
+ border-radius:14px;
+ padding:24px 10px;
+ text-align:center;
+ font-size:19px;
+ font-weight:bold;
+}
+.quote span{color:#ffcf24}
+
+/* FOOTER */
+footer{
+ background:#061b48;
+ color:white;
+ padding:18px 3%;
+ display:flex;
+ justify-content:space-between;
+ gap:10px;
+ flex-wrap:wrap;
+ font-size:12px;
+}
+footer span{color:#ffcf24}
+
+/* MOBILE DESKTOP-STYLE LAYOUT */
+@media(max-width:700px){
+
+ .header{
+  padding:10px 2%;
+  min-height:70px;
+  gap:7px;
+ }
+ .brand{gap:7px}
+ .brand-icon{width:37px;height:37px;font-size:18px}
+ .brand-text h1{font-size:15px}
+ .brand-text h2{font-size:11px}
+ .brand-text p{font-size:9px}
+
+ .nav{
+  gap:8px;
+  justify-content:space-between;
+  width:100%;
+  overflow:visible;
+ }
+ .nav a{font-size:10px}
+ .admin{padding:6px 7px}
+
+ .header{flex-wrap:wrap}
+
+ .hero{padding:25px 2%}
+ .hero-inner{
+  grid-template-columns:1.1fr .9fr;
+  gap:10px;
+ }
+ .hero-content{padding:5px 0}
+ .badge{font-size:9px;padding:7px 9px;margin-bottom:12px}
+ .hero h2{font-size:clamp(22px,5.5vw,34px)}
+ .hero h3{font-size:13px}
+ .hero-content p{font-size:11px;line-height:1.5}
+ .checks{gap:9px;margin-top:15px}
+ .check{font-size:10px;gap:5px}
+ .check b{width:19px;height:19px;font-size:10px}
+ .visual{min-height:180px}
+ .study-art{min-height:170px}
+ .student{font-size:65px}
+ .study-art h3{font-size:14px}
+ .study-art p{font-size:10px;text-align:center}
+
+ .login-card{padding:13px;border-radius:12px}
+ .login-title{font-size:13px;padding:10px;margin-top:-28px;margin-bottom:14px}
+ .tabs{gap:5px;margin-bottom:13px}
+ .tabs button{font-size:10px;padding:9px 3px}
+ .field{margin-bottom:10px}
+ .field label{font-size:10px;margin-bottom:5px}
+ .field input{font-size:11px;padding:10px 7px}
+ .submit{font-size:12px;padding:11px}
+ .or{margin:11px 0}
+ .new-user,.security{font-size:10px}
+ .security{margin-top:10px}
+
+ .features{gap:8px;padding:12px 2%}
+ .feature{padding:10px 6px;gap:6px;border-radius:9px}
+ .feature-icon{width:30px;height:30px;font-size:16px}
+ .feature h3{font-size:10px}
+ .feature p{font-size:9px;line-height:1.3}
+
+ .about{gap:8px;padding:5px 2% 14px}
+ .about-img{font-size:30px;padding:15px 3px}
+ .about h2{font-size:15px}
+ .about p{font-size:9px;line-height:1.4}
+ .quote{font-size:12px;padding:14px 5px}
+ footer{font-size:9px;padding:13px 2%}
+}
+
+@media(max-width:370px){
+ .hero h2{font-size:21px}
+ .hero h3{font-size:11px}
+ .hero-content p{font-size:10px}
+ .feature h3{font-size:9px}
+ .nav a{font-size:9px}
+}
+</style></head><body><header class="header"> <div class="brand">
+  <div class="brand-icon">B</div>
+  <div class="brand-text">
+   <h1>BSEB</h1>
+   <h2>12th Question Paper 2027</h2>
+   <p>Bihar Student Education Portal</p>
+  </div>
+ </div> <nav class="nav">
+  <a href="#">⌂ Home</a>
+  <a href="#papers">▤ Question Papers</a>
+  <a href="#about">ⓘ About</a>
+  <a href="#support">☏ Help</a>
+  <a href="#login" class="admin">♟ Login</a>
+ </nav></header><section class="hero"> <div class="hero-inner">  <div class="hero-content">   <div class="badge">🔥 YOUR EXAM PREPARATION PARTNER</div>   <h2>Your Success Starts With <span>Preparation.</span></h2>   <h3>BSEB Class 12th Question Paper 2027</h3>   <p>
+    Get previous year question papers, model papers and
+    study materials to prepare better and achieve your goals.
+   </p>   <div class="checks">
+    <div class="check"><b>✓</b> Previous Year Papers</div>
+    <div class="check"><b>✓</b> PDF Downloads</div>
+    <div class="check"><b>✓</b> Subject-wise Papers</div>
+    <div class="check"><b>✓</b> Secure Access</div>
+   </div>  </div>  <div class="visual">
+   <div class="study-art">
+    <div class="student">👨🏻‍🎓</div>
+    <h3>Study • Practice • Succeed</h3>
+    <p>Your preparation journey starts here.</p>
+   </div>
+  </div>  <div class="login-card" id="login">   <div class="login-title">🎓 Login / Signup</div>   <div class="tabs">
+    <button id="loginTab" class="active" onclick="showLogin()">➜ Login</button>
+    <button id="signupTab" onclick="showSignup()">♟ Create Account</button>
+   </div>   <!-- LOGIN -->   <form id="loginForm" class="form active"><div class="field">
+ <label>📱 Mobile Number</label>
+ <input id="loginMobile" type="tel"
+  placeholder="+91 Enter your mobile number"
+  maxlength="10" required>
+</div>
+
+<div class="field">
+ <label>🔒 Password</label>
+ <input id="loginPassword" type="password"
+  placeholder="Enter your password" required>
+</div>
+
+<button class="submit" type="submit">Login →</button>
+
+<div class="message" id="loginMessage"></div>
+
+<div class="or">OR</div>
+
+<div class="new-user">
+ New User?
+ <button type="button" onclick="showSignup()">Create Account</button>
+</div>
+
+   </form>   <!-- SIGNUP -->   <form id="signupForm" class="form"><div class="field">
+ <label>👤 Full Name</label>
+ <input id="signupName" type="text"
+  placeholder="Enter your name" required>
+</div>
+
+<div class="field">
+ <label>📱 Mobile Number</label>
+ <input id="signupMobile" type="tel"
+  placeholder="Enter 10 digit mobile number"
+  maxlength="10" required>
+</div>
+
+<div class="field">
+ <label>🔒 Create Password</label>
+ <input id="signupPassword" type="password"
+  placeholder="Minimum 6 characters" required>
+</div>
+
+<div class="field">
+ <label>🔒 Confirm Password</label>
+ <input id="confirmPassword" type="password"
+  placeholder="Confirm your password" required>
+</div>
+
+<button class="submit" type="submit">Create Account →</button>
+
+<div class="message" id="signupMessage"></div>
+
+   </form>   <div class="security">🛡 Secure student portal</div>  </div> </div></section><section class="features" id="papers"> <div class="feature">
+  <div class="feature-icon">📘</div>
+  <div>
+   <h3>Question Papers</h3>
+   <p>Access available papers</p>
+  </div>
+ </div> <div class="feature">
+  <div class="feature-icon">📕</div>
+  <div>
+   <h3>PDF Resources</h3>
+   <p>Download study material</p>
+  </div>
+ </div> <div class="feature">
+  <div class="feature-icon">🛡️</div>
+  <div>
+   <h3>Secure Access</h3>
+   <p>Safe student portal</p>
+  </div>
+ </div> <div class="feature">
+  <div class="feature-icon">📱</div>
+  <div>
+   <h3>Any Device</h3>
+   <p>Mobile, Tablet & PC</p>
+  </div>
+ </div></section><section class="about" id="about"> <div class="about-img">🏫</div> <div>
+  <h2>About Our Portal</h2>
+  <p>
+   BSEB 12th Question Paper 2027 is an independent
+   student resource portal designed to help students
+   access examination preparation materials easily.
+   Our aim is to provide easy access to useful study resources.
+  </p>
+ </div> <div class="quote">
+  🏆<br>
+  Prepare Well...<br>
+  <span>Score High...</span>
+ </div></section><footer id="support">
+ <div>© 2027 BSEB 12th Question Paper Portal ❤️</div>
+ <div>Independent Student Resource Portal</div>
+</footer><script>
+function showLogin(){
+ document.getElementById("loginForm").classList.add("active");
+ document.getElementById("signupForm").classList.remove("active");
+ document.getElementById("loginTab").classList.add("active");
+ document.getElementById("signupTab").classList.remove("active");
+}
+
+function showSignup(){
+ document.getElementById("signupForm").classList.add("active");
+ document.getElementById("loginForm").classList.remove("active");
+ document.getElementById("signupTab").classList.add("active");
+ document.getElementById("loginTab").classList.remove("active");
+}
+
+/* Frontend validation only.
+   Firebase Authentication must be connected for real accounts. */
+
+document.getElementById("loginForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ let mobile=document.getElementById("loginMobile").value.trim();
+ let password=document.getElementById("loginPassword").value;
+
+ if(!/^[0-9]{10}$/.test(mobile)){
+  document.getElementById("loginMessage").innerText=
+   "Please enter a valid 10 digit mobile number.";
+  return;
+ }
+
+ if(password.length<6){
+  document.getElementById("loginMessage").innerText=
+   "Password must contain at least 6 characters.";
+  return;
+ }
+
+ document.getElementById("loginMessage").innerText=
+  "Firebase Authentication is not connected yet.";
+});
+
+document.getElementById("signupForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ let mobile=document.getElementById("signupMobile").value.trim();
+ let password=document.getElementById("signupPassword").value;
+ let confirm=document.getElementById("confirmPassword").value;
+
+ if(!/^[0-9]{10}$/.test(mobile)){
+  document.getElementById("signupMessage").innerText=
+   "Please enter a valid 10 digit mobile number.";
+  return;
+ }
+
+ if(password.length<6){
+  document.getElementById("signupMessage").innerText=
+   "Password must be at least 6 characters.";
+  return;
+ }
+
+ if(password!==confirm){
+  document.getElementById("signupMessage").innerText=
+   "Passwords do not match.";
+  return;
+ }
+
+ document.getElementById("signupMessage").innerText=
+  "Firebase Authentication is not connected yet.";
+});
+</script></body>
+</html>
