@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b49">
+<title>BSEB | 12th Question Paper 2027</title>
+<style>
+:root{--navy:#071b49;--blue:#0759df;--yellow:#ffcf24;--ink:#10234b;--muted:#647391;--line:#dce5f5;--pale:#eef4ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:#f4f7fd;color:var(--ink);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.header{background:var(--navy);color:#fff;border-bottom:4px solid var(--yellow)}
+.nav-wrap{max-width:1200px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.logo{width:54px;height:54px;border:2px solid var(--yellow);border-radius:50%;display:grid;place-items:center;color:var(--yellow);font-weight:900;font-size:25px;flex:none}
+.brand h1{font-size:21px;line-height:1.1}.brand strong{display:block;color:var(--yellow);font-size:15px;margin:4px 0}.brand small{color:#cbd8f4;font-size:11px}
+.nav{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700}
+.nav a:hover{color:var(--yellow)}
+.nav .nav-login{border:2px solid var(--yellow);border-radius:28px;padding:10px 17px}
+.hero{background:radial-gradient(ellipse at 65% 30%,#1761c7 0,transparent 38%),linear-gradient(115deg,#061942,#073e9e);color:white;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #ffffff18;border-radius:50%;right:22%;top:-270px;pointer-events:none}
+.hero-inner{max-width:1200px;margin:auto;padding:52px 22px 48px;display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center;position:relative;z-index:1}
+.hero-copy .eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--yellow);color:#10234b;padding:10px 16px;border-radius:30px;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.3px;margin-bottom:20px}
+.hero h2{font-size:clamp(38px,5vw,62px);line-height:1.04;letter-spacing:-1.7px;margin-bottom:18px;max-width:650px}
+.hero h2 span{color:var(--yellow)}
+.hero h3{font-size:21px;margin-bottom:13px}
+.hero-copy p{max-width:570px;color:#dce8ff;line-height:1.7;font-size:15px}
+.perks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 20px;margin-top:28px}
+.perk{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px}
+.perk i{font-style:normal;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--yellow);color:var(--navy);flex:none}
+.login-card{background:#fff;color:var(--ink);border:1px solid #dce7ff;border-radius:22px;padding:25px;max-width:440px;width:100%;justify-self:end;box-shadow:0 22px 65px #00143c55}
+.card-heading{background:var(--navy);color:white;border-radius:14px;padding:16px;text-align:center;font-size:20px;font-weight:800;margin-bottom:20px}
+.card-heading span{color:var(--yellow);margin-right:7px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#edf3ff;padding:5px;border-radius:12px;margin-bottom:21px}
+.tabs button{border:0;background:transparent;color:var(--ink);padding:12px 7px;border-radius:9px;font-weight:800;cursor:pointer}
+.tabs button.active{background:var(--blue);color:white;box-shadow:0 5px 12px #0759df35}
+.form{display:none}.form.active{display:block}
+.field{margin-bottom:15px}
+.field label{display:block;font-size:13px;font-weight:800;margin-bottom:7px}
+.field input{width:100%;border:1px solid #cbd8ef;background:#fbfdff;border-radius:10px;padding:14px;font-size:14px;color:var(--ink);outline:none;transition:.2s}
+.field input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #0759df18}
+.submit{width:100%;border:0;border-radius:10px;background:linear-gradient(90deg,#0878ed,#064bc4);color:white;padding:15px;font-weight:800;font-size:16px;cursor:pointer;margin-top:3px}
+.submit:hover{filter:brightness(1.06)}
+.form-message{font-size:12px;line-height:1.5;text-align:center;margin-top:12px;color:#b42318;min-height:16px}
+.or{display:flex;align-items:center;gap:12px;color:#8290a9;font-size:12px;margin:17px 0}
+.or:before,.or:after{content:"";height:1px;background:#dce4f2;flex:1}
+.new-user{text-align:center;font-size:13px;color:#52627e}
+.new-user button{border:0;background:none;color:var(--blue);font-weight:800;text-decoration:underline;cursor:pointer;font-size:inherit}
+.secure{text-align:center;color:#75839d;font-size:12px;margin-top:17px}
+.features{max-width:1200px;margin:auto;padding:24px 22px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.feature{display:flex;align-items:center;gap:12px;background:white;border:1px solid var(--line);border-radius:14px;padding:17px 13px;box-shadow:0 7px 22px #12366b0b}
+.feature-icon{width:44px;height:44px;border-radius:12px;background:#e8f0ff;display:grid;place-items:center;font-size:22px;flex:none}
+.feature h4{font-size:14px;margin-bottom:4px}.feature p{font-size:11px;color:var(--muted);line-height:1.4}
+.about{max-width:1200px;margin:0 auto;padding:0 22px 28px;display:grid;grid-template-columns:1fr 2fr 1fr;gap:18px;align-items:stretch}
+.about-art,.about-copy,.quote{border-radius:15px;padding:22px;background:white;border:1px solid var(--line)}
+.about-art{display:grid;place-items:center;font-size:58px;background:linear-gradient(135deg,#d9eaff,#f6f9ff)}
+.about-copy h3{font-size:22px;margin-bottom:8px}.about-copy p{font-size:13px;line-height:1.7;color:#52627e}
+.quote{background:var(--navy);color:white;text-align:center;display:grid;place-content:center;font-weight:800;font-size:18px;line-height:1.6}
+.quote span{color:var(--yellow)}
+footer{background:#041536;color:#dce6fa;padding:18px 22px;font-size:12px}
+.footer-inner{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer b{color:var(--yellow)}
+@media(max-width:850px){.nav-wrap{flex-wrap:wrap}.nav{width:100%;justify-content:space-between;gap:10px}.hero-inner{gap:22px}.hero h2{font-size:42px}.features{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){
+ .nav-wrap{padding:11px 14px;gap:12px}.logo{width:43px;height:43px;font-size:20px}.brand h1{font-size:18px}.brand strong{font-size:12px}.brand small{font-size:9px}
+ .nav{gap:6px;font-size:10px;overflow-x:auto;padding-bottom:2px}.nav a{white-space:nowrap}.nav .nav-login{padding:7px 10px}
+ .hero-inner{padding:30px 15px 28px;grid-template-columns:1fr;gap:25px}.hero-copy .eyebrow{font-size:10px;padding:8px 12px;margin-bottom:15px}
+ .hero h2{font-size:clamp(36px,10vw,48px);letter-spacing:-1px}.hero h3{font-size:17px}.hero-copy p{font-size:13px}
+ .perks{gap:12px 8px;margin-top:20px}.perk{font-size:11px;gap:7px}.perk i{width:22px;height:22px;font-size:12px}
+ .login-card{justify-self:center;padding:19px;border-radius:17px}.card-heading{font-size:17px;padding:13px;margin-bottom:16px}
+ .features{padding:15px;gap:9px}.feature{padding:11px 8px;gap:8px}.feature-icon{width:34px;height:34px;font-size:17px;border-radius:9px}.feature h4{font-size:11px}.feature p{font-size:9px}
+ .about{padding:0 15px 20px;grid-template-columns:72px 1fr;gap:9px}.about-art{font-size:35px;padding:12px}.about-copy{padding:14px}.about-copy h3{font-size:16px}.about-copy p{font-size:10px}.quote{grid-column:1/-1;padding:13px;font-size:14px}
+ footer{font-size:10px;padding:14px}
+}
+@media(max-width:360px){.nav{font-size:9px}.features{grid-template-columns:1fr 1fr}.feature{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header class="header">
+ <div class="nav-wrap">
+  <a class="brand" href="#">
+   <div class="logo">B</div><div><h1>BSEB</h1><strong>12th Question Paper 2027</strong><small>Bihar Student Education Portal</small></div>
+  </a>
+  <nav class="nav" aria-label="Main navigation">
+   <a href="#">⌂ Home</a><a href="#papers">▤ Question Papers</a><a href="#about">ⓘ About</a><a href="#support">☏ Help</a><a class="nav-login" href="#login">♟ Login</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="hero-copy">
+   <div class="eyebrow">🔥 Your exam preparation partner</div>
+   <h2>Your Success<br>Starts With <span>Preparation.</span></h2>
+   <h3>BSEB Class 12th Question Paper 2027</h3>
+   <p>Get previous year question papers, model papers and study materials to prepare better and achieve your goals.</p>
+   <div class="perks">
+    <div class="perk"><i>✓</i>Previous Year Papers</div><div class="perk"><i>✓</i>PDF Downloads</div>
+    <div class="perk"><i>✓</i>Subject-wise Papers</div><div class="perk"><i>✓</i>Secure Access</div>
+   </div>
+  </div>
+  <section class="login-card" id="login" aria-label="Student login">
+   <div class="card-heading"><span>🎓</span> Login / Signup</div>
+   <div class="tabs">
+    <button type="button" id="loginTab" class="active" aria-selected="true">➜ Login</button>
+    <button type="button" id="signupTab" aria-selected="false">♟ Create Account</button>
+   </div>
+   <form id="loginForm" class="form active">
+    <div class="field"><label for="loginMobile">📱 Mobile Number</label><input id="loginMobile" type="tel" inputmode="numeric" maxlength="10" placeholder="10 digit mobile number" required></div>
+    <div class="field"><label for="loginPassword">🔒 Password</label><input id="loginPassword" type="password" placeholder="Enter your password" required></div>
+    <button class="submit" type="submit">Login&nbsp; →</button><p class="form-message" id="loginMessage" aria-live="polite"></p>
+    <div class="or">OR</div><p class="new-user">New User? <button type="button" id="goSignup">Create Account</button></p>
+   </form>
+   <form id="signupForm" class="form">
+    <div class="field"><label for="signupName">👤 Full Name</label><input id="signupName" type="text" placeholder="Enter your full name" required></div>
+    <div class="field"><label for="signupMobile">📱 Mobile Number</label><input id="signupMobile" type="tel" inputmode="numeric" maxlength="10" placeholder="10 digit mobile number" required></div>
+    <div class="field"><label for="signupPassword">🔒 Create Password</label><input id="signupPassword" type="password" minlength="6" placeholder="At least 6 characters" required></div>
+    <div class="field"><label for="confirmPassword">🔒 Confirm Password</label><input id="confirmPassword" type="password" minlength="6" placeholder="Re-enter your password" required></div>
+    <button class="submit" type="submit">Create Account&nbsp; →</button><p class="form-message" id="signupMessage" aria-live="polite"></p>
+    <div class="or">OR</div><p class="new-user">Already registered? <button type="button" id="goLogin">Login</button></p>
+   </form>
+   <p class="secure">🛡 Secure student portal</p>
+  </section>
+ </div>
+</section>
+<section class="features" id="papers">
+ <article class="feature"><div class="feature-icon">📘</div><div><h4>Question Papers</h4><p>Access available papers</p></div></article>
+ <article class="feature"><div class="feature-icon">📕</div><div><h4>PDF Resources</h4><p>Download study material</p></div></article>
+ <article class="feature"><div class="feature-icon">🛡️</div><div><h4>Secure Access</h4><p>Protected student portal</p></div></article>
+ <article class="feature"><div class="feature-icon">📱</div><div><h4>Any Device</h4><p>Mobile, tablet and PC</p></div></article>
+</section>
+<section class="about" id="about">
+ <div class="about-art">🏫</div><div class="about-copy"><h3>About Our Portal</h3><p>BSEB 12th Question Paper 2027 is an independent student resource portal designed to help students access examination preparation materials easily. Our aim is to provide easy access to useful study resources.</p></div><div class="quote">🏆<br>Prepare Well...<br><span>Score High...</span></div>
+</section>
+</main>
+<footer id="support"><div class="footer-inner"><div>© 2027 BSEB 12th Question Paper Portal ❤️</div><div>Independent Student Resource Portal</div></div></footer>
+<script>
+const loginForm=document.getElementById('loginForm');
+const signupForm=document.getElementById('signupForm');
+const loginTab=document.getElementById('loginTab');
+const signupTab=document.getElementById('signupTab');
+function showForm(which){
+ const login=which==='login';
+ loginForm.classList.toggle('active',login);
+ signupForm.classList.toggle('active',!login);
+ loginTab.classList.toggle('active',login);
+ signupTab.classList.toggle('active',!login);
+ loginTab.setAttribute('aria-selected',String(login));
+ signupTab.setAttribute('aria-selected',String(!login));
+ document.getElementById(login?'loginMessage':'signupMessage').textContent='';
+}
+loginTab.addEventListener('click',()=>showForm('login'));
+signupTab.addEventListener('click',()=>showForm('signup'));
+document.getElementById('goSignup').addEventListener('click',()=>showForm('signup'));
+document.getElementById('goLogin').addEventListener('click',()=>showForm('login'));
+function validMobile(value){return /^[0-9]{10}$/.test(value.trim())}
+loginForm.addEventListener('submit',e=>{
+ e.preventDefault();
+ const mobile=document.getElementById('loginMobile').value;
+ const password=document.getElementById('loginPassword').value;
+ const msg=document.getElementById('loginMessage');
+ if(!validMobile(mobile)){msg.textContent='Please enter a valid 10 digit mobile number.';return}
+ if(password.length<6){msg.textContent='Password must contain at least 6 characters.';return}
+ msg.textContent='Design preview only: connect Firebase Authentication to enable real login.';
+});
+signupForm.addEventListener('submit',e=>{
+ e.preventDefault();
+ const mobile=document.getElementById('signupMobile').value;
+ const password=document.getElementById('signupPassword').value;
+ const confirm=document.getElementById('confirmPassword').value;
+ const msg=document.getElementById('signupMessage');
+ if(!validMobile(mobile)){msg.textContent='Please enter a valid 10 digit mobile number.';return}
+ if(password.length<6){msg.textContent='Password must be at least 6 characters.';return}
+ if(password!==confirm){msg.textContent='Passwords do not match.';return}
+ msg.textContent='Design preview only: connect Firebase Authentication to create real accounts.';
+});
+</script>
+</body>
+</html>
