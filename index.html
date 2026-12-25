@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07152f">
+<meta name="description" content="BSEB 2027 Class 12 student portal for question papers and study resources.">
+<title>BSEB 2027 | Student Portal</title>
+<style>
+:root{
+  --bg:#07152f;--ink:#f7f8ff;--muted:#b8c7df;--gold:#f6c95b;
+  --cyan:#54dfff;--blue:#267dff;--violet:#845bff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{min-height:100%;background:var(--bg)}
+body{
+  min-height:100vh;overflow-x:hidden;color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  background:
+    radial-gradient(ellipse at 7% 38%,rgba(20,119,255,.24),transparent 37%),
+    radial-gradient(ellipse at 96% 78%,rgba(123,77,255,.2),transparent 35%),
+    linear-gradient(135deg,#050d20 0%,#0a1c3c 52%,#090f27 100%);
+}
+a{color:#78e4ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.page{width:100%;max-width:1360px;margin:auto;padding:25px 34px 18px}
+.header{display:flex;align-items:center;gap:16px;padding-bottom:18px;position:relative;border-bottom:1px solid rgba(130,175,255,.25)}
+.header:after{content:"";position:absolute;left:0;bottom:-1px;width:210px;height:2px;background:linear-gradient(90deg,var(--gold),var(--cyan),transparent)}
+.logo{width:76px;height:76px;flex:0 0 76px;object-fit:contain;padding:6px;background:#fff;border:2px solid rgba(255,255,255,.8);border-radius:20px;box-shadow:0 8px 28px rgba(45,147,255,.22)}
+.brand h1{font-size:clamp(25px,3vw,38px);font-weight:950;letter-spacing:-1px}
+.brand h1 span{color:var(--gold)}
+.brand p{margin-top:4px;color:#b8c9e4;font-size:12px;letter-spacing:.6px}
+.header-note{margin-left:auto;color:#d8e5ff;font-size:13px;text-align:right}
+.header-note strong{display:block;color:var(--gold);font-size:20px;margin-bottom:3px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);align-items:center;gap:clamp(25px,5vw,76px);padding:52px 4px 42px;min-height:620px}
+.intro{
+  position:relative;isolation:isolate;overflow:hidden;min-width:0;padding:22px 18px;
+  border:1px solid rgba(105,190,255,.22);border-radius:24px;
+  background:linear-gradient(90deg,rgba(4,13,35,.68),rgba(5,17,43,.36)),
+             url('/bseb-school-background.jpg') center/cover no-repeat;
+  box-shadow:inset 0 0 35px rgba(4,13,35,.22),0 16px 40px rgba(0,0,0,.14)
+}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border:1px solid rgba(84,223,255,.35);border-radius:999px;background:rgba(24,92,151,.18);color:#d5f7ff;font-size:11px;font-weight:850;letter-spacing:1.5px;box-shadow:0 8px 28px rgba(30,140,255,.1)}
+.eyebrow b{color:var(--gold);font-size:16px}
+.intro h2{font-size:clamp(43px,5.4vw,72px);line-height:.98;letter-spacing:-2.7px;margin:25px 0 18px;font-weight:950}
+.intro h2 span{display:block;background:linear-gradient(100deg,#ffe39a 0%,#f7c74f 38%,#6edfff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.desc{max-width:540px;color:#c1cde1;font-size:15px;line-height:1.8}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,220px));gap:12px;margin-top:28px;max-width:465px}
+.feature{display:flex;align-items:center;gap:10px;min-height:58px;padding:10px 12px;border:1px solid rgba(112,168,255,.25);border-radius:14px;background:linear-gradient(135deg,rgba(20,61,111,.55),rgba(10,25,56,.58));color:#edf5ff;font-size:12px;font-weight:750;box-shadow:inset 0 1px rgba(255,255,255,.04)}
+.feature-icon{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:9px;background:linear-gradient(145deg,#ffe08a,#e9a92c);color:#15203a;font-size:16px}
+.motto{margin-top:28px;color:var(--gold);font-family:Georgia,serif;font-style:italic;font-size:clamp(18px,2.2vw,25px);letter-spacing:.3px}
+.login-card{position:relative;isolation:isolate;width:100%;min-width:0;padding:30px;border:1px solid rgba(117,184,255,.36);border-radius:26px;background:linear-gradient(145deg,rgba(15,35,75,.92),rgba(5,15,39,.96));box-shadow:0 28px 80px rgba(0,0,0,.42),0 0 45px rgba(41,139,255,.14);backdrop-filter:blur(22px)}
+.login-card:before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:3px;border-radius:26px 26px 0 0;background:linear-gradient(90deg,var(--gold),var(--cyan),var(--violet))}
+.card-top{display:flex;align-items:center;gap:14px;padding-bottom:22px;margin-bottom:20px;border-bottom:1px solid rgba(111,180,255,.22)}
+.board-logo{width:66px;height:66px;flex:0 0 66px;object-fit:contain;padding:5px;background:#fff;border:2px solid rgba(255,255,255,.8);border-radius:18px;box-shadow:0 7px 24px rgba(44,144,255,.2)}
+.card-top h3{font-size:25px;letter-spacing:-.6px;font-weight:900}
+.card-top p{margin-top:5px;color:#aebfda;font-size:11px}
+.field{margin:16px 0}
+.field label{display:block;margin-bottom:8px;color:#e4edff;font-size:12px;font-weight:750}
+.input-wrap{height:52px;display:flex;align-items:center;gap:10px;padding:0 13px;border:1px solid rgba(137,170,220,.28);border-radius:13px;background:rgba(3,10,27,.7);transition:.2s}
+.input-wrap:focus-within{border-color:var(--cyan);box-shadow:0 0 0 4px rgba(84,223,255,.1)}
+.input-icon{color:var(--cyan);font-size:17px}
+.input-wrap input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:white;font-size:13px}
+.input-wrap input::placeholder{color:#788baa}
+.eye{border:0;background:transparent;color:#c6d8f4;font-size:17px;padding:4px;cursor:pointer}
+.options{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:15px 0 19px;font-size:11px}
+.remember{display:flex;align-items:center;gap:7px;color:#cfdaed;white-space:nowrap}
+.remember input{accent-color:#42c9f2;width:14px;height:14px}
+.primary,.paper-btn{width:100%;min-height:51px;display:flex;align-items:center;justify-content:center;border-radius:13px;font-size:12px;font-weight:850;letter-spacing:.5px}
+.primary{border:0;color:#07152f;cursor:pointer;background:linear-gradient(100deg,#ffe08a 0%,#f5c34d 45%,#7be4ff 100%);box-shadow:0 12px 28px rgba(224,174,65,.2);transition:transform .2s,filter .2s}
+.primary:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.or{display:flex;align-items:center;gap:12px;margin:20px 0;color:#8498ba;font-size:10px}
+.or:before,.or:after{content:"";height:1px;flex:1;background:rgba(135,166,211,.25)}
+.paper-btn{border:1px solid rgba(105,199,255,.42);color:#eff8ff;background:linear-gradient(100deg,rgba(27,105,173,.2),rgba(96,75,174,.15));transition:.2s}
+.paper-btn:hover{background:rgba(42,130,211,.25);border-color:var(--cyan);text-decoration:none}
+.signup{text-align:center;margin-top:18px;color:#aebdd6;font-size:11px}
+.signup a{font-weight:800;margin-left:4px}
+.message{min-height:16px;margin-top:10px;text-align:center;color:#ffd0a4;font-size:10px;line-height:1.5}
+.footer{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap;padding:13px 0 5px;border-top:1px solid rgba(117,168,238,.17);color:#8294b3;font-size:10px;letter-spacing:.25px}
+.footer strong{color:#c5d6f0}
+@media(max-width:650px){
+ .page{padding:12px 8px}
+ .header{gap:8px;padding-bottom:11px}
+ .logo{width:46px;height:46px;flex-basis:46px;border-radius:12px;padding:3px}
+ .brand h1{font-size:19px;letter-spacing:-.5px}
+ .brand p{font-size:8px;letter-spacing:0}
+ .header-note{font-size:7px}
+ .header-note strong{font-size:11px}
+ .main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px;padding:25px 0 17px;min-height:0}
+ .intro{padding:12px 7px;border-radius:13px;background-position:center;background-size:cover}
+ .eyebrow{gap:3px;padding:7px 4px;font-size:6px;letter-spacing:.1px}
+ .eyebrow b{font-size:9px}
+ .intro h2{font-size:clamp(20px,6vw,30px);letter-spacing:-.8px;margin:15px 0 10px}
+ .desc{font-size:8px;line-height:1.55}
+ .feature-grid{grid-template-columns:1fr;gap:7px;margin-top:14px}
+ .feature{min-height:31px;padding:5px 5px;gap:5px;border-radius:8px;font-size:7px}
+ .feature-icon{width:18px;height:18px;flex-basis:18px;border-radius:5px;font-size:10px}
+ .motto{font-size:10px;margin-top:14px}
+ .login-card{padding:10px 7px;border-radius:13px}
+ .login-card:before{border-radius:13px 13px 0 0}
+ .card-top{gap:5px;padding-bottom:10px;margin-bottom:10px}
+ .board-logo{width:31px;height:31px;flex-basis:31px;border-radius:9px;padding:2px}
+ .card-top h3{font-size:clamp(10px,3.2vw,15px);letter-spacing:-.2px}
+ .card-top p{font-size:6px;margin-top:2px}
+ .field{margin:9px 0}
+ .field label{font-size:7px;margin-bottom:4px}
+ .input-wrap{height:32px;gap:4px;padding:0 5px;border-radius:7px}
+ .input-icon{font-size:10px}
+ .input-wrap input{font-size:7px}
+ .eye{font-size:11px;padding:1px}
+ .options{font-size:6px;gap:3px;margin:8px 0 10px}
+ .remember{gap:3px}
+ .remember input{width:9px;height:9px}
+ .primary,.paper-btn{min-height:32px;font-size:7px;letter-spacing:0;border-radius:7px}
+ .or{font-size:7px;margin:9px 0;gap:5px}
+ .signup{font-size:6px;margin-top:9px}
+ .message{font-size:6px;min-height:12px}
+ .footer{gap:6px;font-size:7px;padding-top:9px}
+}
+@media(max-width:360px){
+ .page{padding-left:5px;padding-right:5px}
+ .main{gap:5px}
+ .login-card{padding:8px 5px}
+ .brand h1{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+ <header class="header">
+  <img src="/bihar-board.png" class="logo" alt="Bihar Board logo">
+  <div class="brand"><h1>BSEB <span>2027</span></h1><p>BIHAR SCHOOL EXAMINATION BOARD · CLASS XII</p></div>
+  <div class="header-note"><strong>शिक्षा से उज्ज्वल बिहार</strong>STUDENT EXCELLENCE PORTAL</div>
+ </header>
+
+ <main class="main">
+  <section class="intro">
+   <div class="eyebrow"><b>✦</b> STUDENT LEARNING PLATFORM</div>
+   <h2>YOUR FUTURE.<span>YOUR ACCOUNT.</span></h2>
+   <p class="desc">Your BSEB study space, beautifully organised. Access question papers, model papers and subject-wise resources from one simple student portal.</p>
+   <div class="feature-grid">
+    <div class="feature"><span class="feature-icon">▤</span>Previous Year Papers</div>
+    <div class="feature"><span class="feature-icon">⇩</span>PDF Downloads</div>
+    <div class="feature"><span class="feature-icon">▣</span>Subject-wise Papers</div>
+    <div class="feature"><span class="feature-icon">✓</span>Student Resources</div>
+   </div>
+   <div class="motto">Dream Big · Study Smart · Shine Bright</div>
+  </section>
+
+  <section class="login-card">
+   <div class="card-top">
+    <img src="/bihar-board.png" class="board-logo" alt="Bihar Board logo">
+    <div><h3>Welcome Back</h3><p>Sign in to continue your learning journey</p></div>
+   </div>
+   <form id="loginForm">
+    <div class="field">
+     <label for="userId">USER ID / MOBILE NUMBER</label>
+     <div class="input-wrap"><span class="input-icon">♙</span><input id="userId" type="text" placeholder="Enter your User ID" autocomplete="username" required></div>
+    </div>
+    <div class="field">
+     <label for="password">PASSWORD</label>
+     <div class="input-wrap"><span class="input-icon">▣</span><input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" required><button class="eye" type="button" id="togglePassword" aria-label="Show password">◉</button></div>
+    </div>
+    <div class="options">
+     <label class="remember"><input type="checkbox" id="remember"> Remember me</label>
+     <a href="forgot-password.html">Forgot Password?</a>
+    </div>
+    <button type="submit" class="primary">✦ &nbsp; LOGIN TO ACCOUNT</button>
+    <div class="message" id="message" aria-live="polite"></div>
+   </form>
+   <div class="or">OR</div>
+   <a href="question-papers.html" class="paper-btn">▤ &nbsp; EXPLORE QUESTION PAPERS &nbsp; ›</a>
+   <div class="signup">New student? <a href="register.html">Create an Account</a></div>
+  </section>
+ </main>
+
+ <footer class="footer"><strong>◆ Secure Student Portal</strong><span>© 2027 BSEB 12th Question Paper Portal</span><span>Independent Student Resource</span></footer>
+</div>
+<script>
+const passwordInput=document.getElementById("password");
+document.getElementById("togglePassword").addEventListener("click",function(){
+ const visible=passwordInput.type==="password";
+ passwordInput.type=visible?"text":"password";
+ this.textContent=visible?"◎":"◉";
+ this.setAttribute("aria-label",visible?"Hide password":"Show password");
+});
+document.getElementById("loginForm").addEventListener("submit",function(event){
+ event.preventDefault();
+ document.getElementById("message").textContent="Login service abhi connect nahi hai. Real login ke liye Firebase ya secure server authentication integrate karein.";
+});
+</script>
+</body>
+</html>
